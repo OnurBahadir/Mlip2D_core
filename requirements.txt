@@ -1,0 +1,12 @@
+numpy
+matplotlib
+pandas
+pyyaml
+tqdm
+ase>=3.23
+phonopy
+mace-torch
+# optional
+# torch-dftd      # D3 dispersion for mace_mp(..., dispersion=True)
+# scienceplots    # figure style
+# gpaw            # band.py (Linux / Colab: conda install -c conda-forge gpaw)
